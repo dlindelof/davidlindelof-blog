@@ -1,7 +1,14 @@
 ---
-title: "A Design Patterns playbook for a data science team"
+title: "A Data Science Stakeholder Playbook"
 date: 2026-12-01
 description: "How we used an LLM to draft a Design Patterns-style playbook for recurring stakeholder requests—and then turned it into an AI skill that drafts replies for us."
+image: preview.png
+image-width: "1200"
+image-height: "630"
+image-alt: "A Data Science Stakeholder Playbook: 10 Monty Python-named patterns, turned into an AI skill, illustrated with an upside-down Norwegian Blue parrot resting on a navy Playbook alongside an AI sparkle speech bubble."
+open-graph: true
+twitter-card:
+  card-style: summary_large_image
 draft: true
 categories:
   - tools
@@ -15,7 +22,7 @@ A few weeks ago, after several rounds of 1:1s and wellness checks with my team, 
 
 > Do we have a process for X?
 
-Here, *X* stands for any of the tricky situations we data scientists, as *de facto* internal consultants, face on an almost daily basis:
+where *X* stands for any of the tricky situations we data scientists, as *de facto* internal consultants, face on an almost daily basis:
 
 - pushing back against pointless requests
 - pushing back against reviewing obviously AI-generated experiment designs
@@ -24,21 +31,23 @@ Here, *X* stands for any of the tricky situations we data scientists, as *de fac
 
 ## Borrowing from *Design Patterns*
 
-The [Manager Tools](https://www.manager-tools.com/) folks (if you're not listening to their podcast, you should be) have an episode on developing a *playbook*: a living document that captures the steps you took when dealing with a tricky, recurring situation. Being the lazy manager that I am, I figured it could be fun to have our in-house chatbot draft one for us. Boy, was I impressed.
+The [Manager Tools](https://www.manager-tools.com/) folks (if you're not listening to their podcast, you should) have an episode on developing a *playbook*: a living document that captures the steps you took when dealing with a tricky, recurring situation. Being the lazy manager that I am, I figured it could be fun to have our in-house chatbot draft one for us. Boy, was I impressed.
 
 Besides seeding the prompt with the four situations above, I explicitly asked the chatbot to follow the structure of [*Design Patterns*](https://en.wikipedia.org/wiki/Design_Patterns). I wanted more than a rigid cookbook: I wanted a document that acknowledges the forces at play, explains how to recognize the situation, and suggests a two-step response---first a friendly redirect to the stakeholder, and then a firmer stance if they push back.
 
-In the spirit of *Design Patterns*, I also asked the agent to suggest memorable *names* for each situation---drawn, if possible, from 80s--90s pop culture (don't ask).
+In the spirit of *Design Patterns*, I also asked the agent to suggest memorable *names* for each situation---drawn, if possible, from Monty Python (don't ask).
 
 ## A sample entry: The Dead Parrot
 
-The agent generated a full playbook covering [N]<!-- TODO: replace [N] with the actual number of situations --> common situations. I probably shouldn't share the entire document, but here is a sample:
+The agent generated a full playbook covering 10 common situations. I can't share the entire document, but here is a sample:
 
 > **The Dead Parrot (Revisiting Settled Analyses)**
 >
 > **The Situation**
 >
 > A stakeholder asks to revisit, refresh, or re-run an analysis that was completed and settled 6 to 18 months ago---either because a new PM joined the product area, someone didn't like the original conclusion, or they assume "it's just re-running the script with 2026 dates."
+
+![The Dead Parrot in the wild: a settled analysis that is definitely not pining for the fjords.](dead-parrot-playbook.png){fig-alt="Editorial cartoon of an enthusiastic product manager holding a dusty 2024 bar-chart scroll topped with an upside-down dead blue-and-green parrot, asking 'Just re-run it with 2026 dates?', across from a deadpan data scientist behind a laptop pointing to an open book labeled PLAYBOOK."}
 
 That opening is followed by sections titled **How to Spot It**, **The Competing Pressures**, **The Common Trap**, **Guiding Principle**, and the most useful one of all:
 
