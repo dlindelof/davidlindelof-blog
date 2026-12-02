@@ -10,7 +10,78 @@
 <atom:link href="https://blog.davidlindelof.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>Notes on statistics, data science, software engineering, and scientific computing.</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Wed, 18 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>A Data Science Stakeholder Playbook</title>
+  <link>https://blog.davidlindelof.com/posts/2026/12/data-science-team-playbook/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p>I don’t think you have yet stretched your chatbot’s capabilities to their limits. I’m pretty sure I haven’t.</p>
+<p>A few weeks ago, after several rounds of 1:1s and wellness checks with my team, I realized there was a recurring question:</p>
+<blockquote class="blockquote">
+<p>Do we have a process for X?</p>
+</blockquote>
+<p>where <em>X</em> stands for any of the tricky situations we data scientists, as <em>de facto</em> internal consultants, face on an almost daily basis:</p>
+<ul>
+<li>pushing back against pointless requests</li>
+<li>pushing back against reviewing obviously AI-generated experiment designs</li>
+<li>handling requests to revisit an old analysis whose underlying data has, by now, almost certainly been wiped out</li>
+<li>announcing the discovery of an error that invalidates a previous analysis</li>
+</ul>
+<section id="borrowing-from-design-patterns" class="level2">
+<h2 class="anchored" data-anchor-id="borrowing-from-design-patterns">Borrowing from <em>Design Patterns</em></h2>
+<p>The <a href="https://www.manager-tools.com/">Manager Tools</a> folks (if you’re not listening to their podcast, you should) have an episode on developing a <em>playbook</em>: a living document that captures the steps you took when dealing with a tricky, recurring situation. Being the lazy manager that I am, I figured it could be fun to have our in-house chatbot draft one for us. Boy, was I impressed.</p>
+<p>Besides seeding the prompt with the four situations above, I explicitly asked the chatbot to follow the structure of <a href="https://en.wikipedia.org/wiki/Design_Patterns"><em>Design Patterns</em></a>. I wanted more than a rigid cookbook: I wanted a document that acknowledges the forces at play, explains how to recognize the situation, and suggests a two-step response—first a friendly redirect to the stakeholder, and then a firmer stance if they push back.</p>
+<p>In the spirit of <em>Design Patterns</em>, I also asked the agent to suggest memorable <em>names</em> for each situation—drawn, if possible, from Monty Python (don’t ask).</p>
+</section>
+<section id="a-sample-entry-the-dead-parrot" class="level2">
+<h2 class="anchored" data-anchor-id="a-sample-entry-the-dead-parrot">A sample entry: The Dead Parrot</h2>
+<p>The agent generated a full playbook covering 10 common situations. I can’t share the entire document, but here is a sample:</p>
+<blockquote class="blockquote">
+<p><strong>The Dead Parrot (Revisiting Settled Analyses)</strong></p>
+<p><strong>The Situation</strong></p>
+<p>A stakeholder asks to revisit, refresh, or re-run an analysis that was completed and settled 6 to 18 months ago—either because a new PM joined the product area, someone didn’t like the original conclusion, or they assume “it’s just re-running the script with 2026 dates.”</p>
+</blockquote>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://blog.davidlindelof.com/posts/2026/12/data-science-team-playbook/dead-parrot-playbook.png" class="img-fluid figure-img" alt="Editorial cartoon of an enthusiastic product manager holding a dusty 2024 bar-chart scroll topped with an upside-down dead blue-and-green parrot, asking 'Just re-run it with 2026 dates?', across from a deadpan data scientist behind a laptop pointing to an open book labeled PLAYBOOK."></p>
+<figcaption>The Dead Parrot in the wild: a settled analysis that is definitely not pining for the fjords.</figcaption>
+</figure>
+</div>
+<p>That opening is followed by sections titled <strong>How to Spot It</strong>, <strong>The Competing Pressures</strong>, <strong>The Common Trap</strong>, <strong>Guiding Principle</strong>, and the most useful one of all:</p>
+<blockquote class="blockquote">
+<p><strong>Example Talking Points</strong></p>
+<p><strong>Step 1—Friendly Redirect:</strong> We looked at this back in [point in time] and found [summary of findings], which we’ve been using as our baseline since then. Because a few of the underlying tables and logging flags have changed, rebuilding that analysis would take roughly [X days] rather than a quick script re-run. Before we invest that time, has something major changed in the product or creator behavior that makes you think the conclusions would flip—and is there an upcoming decision waiting on it?</p>
+</blockquote>
+<p>Next comes <strong>Step 2—Holding the Line</strong>, with slightly stronger yet still friendly and professional language. Each entry closes with a <strong>Who to Pull In</strong> section, advising when it’s fine to handle the situation alone, when to ask peers for help, and when to bring in your manager.</p>
+</section>
+<section id="from-living-document-to-agent-skill" class="level2">
+<h2 class="anchored" data-anchor-id="from-living-document-to-agent-skill">From living document to agent skill</h2>
+<p>The playbook was very well received by my team. But, this being 2026, you can imagine what happened next. I began seeing a lot of prompts along the lines of:</p>
+<blockquote class="blockquote">
+<p>Using the guidance in [link to the playbook], how should I respond to the following request:</p>
+<p>[a copy-pasted DM from a product manager with a typical ad-hoc request]</p>
+</blockquote>
+<p>And I have to admit, the chatbot usually did an amazingly good job: classifying the ad-hoc request into one of the playbook’s patterns, diagnosing the competing pressures, and drafting replies ready to be copy-pasted back.</p>
+<p>We have since evolved the playbook into a proper Gemini skill, which gets loaded automatically whenever a data scientist asks for guidance on handling an ad-hoc request. It has already helped me navigate a few asks from director+ stakeholders, freeing me from having to craft a tactful, polite way to say “no” from scratch.</p>
+<p>Next time you’re experimenting with your favorite chatbot, give this a try—I’m pretty sure you’ll be amazed.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>tools</category>
+  <category>management</category>
+  <category>ai</category>
+  <guid>https://blog.davidlindelof.com/posts/2026/12/data-science-team-playbook/</guid>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://blog.davidlindelof.com/posts/2026/12/data-science-team-playbook/preview.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
 <item>
   <title>Log-transforming the outcome vs. using a log-link GLM in skewed creator experiments</title>
   <link>https://blog.davidlindelof.com/posts/2026/11/log-transform-vs-glm/</link>
@@ -12974,150 +13045,6 @@ treatcontrol -0.3825046 -0.03425957</code></pre>
  ]]></description>
   <guid>https://blog.davidlindelof.com/posts/2023/02/quick-note-about-bootstrapping/</guid>
   <pubDate>Mon, 06 Feb 2023 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>The most under-rated programming books</title>
-  <link>https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p>Ask any programmer what their favourite programming book is, and their answer will be one of the usual suspects: <em>Code Complete, The Pragmatic Programmer,</em> or <em>Design Patterns.</em> And rightly so; these are outstanding and highly-regarded works that belong to every programmer’s bookshelf. (If you’re just starting out building up your bookshelf, <a href="https://blog.codinghorror.com/recommended-reading-for-developers/">Jeff Atwood has some great recommendations</a>).</p>
-<p>But once you get past the “essential” books you’ll find that there are many incredibly good programming books out there that people don’t talk much about, but which were essential in taking me to the next levels in my professional growth.</p>
-<p>Here’s a partial list of such books; I’m sure there are many others, feel free to mention them in the comments.</p>
-<section id="growing-object-oriented-software-guided-by-tests" class="level2">
-<h2 class="anchored" data-anchor-id="growing-object-oriented-software-guided-by-tests"><a href="https://lesen.amazon.de/kp/embed?asin=B002TIOYVW&amp;preview=newtab&amp;linkCode=kpe&amp;ref_=cm_sw_r_kb_dp_GZV27G0F7TCFK4VE5JM6">Growing Object-Oriented Software, Guided by Tests</a></h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/B002TIOYVW.01.L.jpg" class="img-fluid figure-img"></p>
-<figcaption>Cover of “Growing Object-Oriented Software, Guided by Tests</figcaption>
-</figure>
-</div>
-<!--more-->
-<p>Imagine looking over the shoulders of a master programmer as she develops a real-world application, feature by feature, beginning each feature with an automated end-to-end integration test, and ending it with a round of refactoring. This is what you get reading this book, as the authors walk you through the development of an automated auction bidding system.</p>
-<p>Unlike traditional books on test-driven development (TDD), this one begins by setting up a test harness around the <em>entire system</em>, simulating the chat-based API of the auction system. That makes it possible to write end-to-end tests for each use case, <em>before</em> switching to TDD to write the classes that implement the use case.</p>
-<p>It’s the only book I know that covers a complete case study like this. It’s quite possibly the only programming book I’ve read twice, and it has had a profound impact on the way I now develop machine-learning systems. This book inspired me to begin a machine-learning project in R with a test harness mimicking the production database systems; <a href="../../../../posts/2019/11/machine-learning-in-r-start-with-an-end-to-end-test/">I’ve given an overview of the project elsewhere</a>.</p>
-<p>This book also helped me understand the importance of mocking class collaborators: classes whose behaviour needs to be stubbed in order to write unit tests. I used to frown on excessive use of collaborators; now I fully embrace them. But one of the book’s key takeaway messages is perhaps too easy to overlook in some languages such as Python: <em>never mock a class you don’t own</em>. Except for primitive, stable classes (such as <code>String</code>), it’s almost always better to write a thin wrapper for third-party libraries (heavily covered by its own integration tests), and then mock <em>the wrapper</em> (which you own) instead of the third-party library (which you don’t).</p>
-</section>
-<section id="your-code-as-a-crime-scene" class="level2">
-<h2 class="anchored" data-anchor-id="your-code-as-a-crime-scene"><a href="https://lesen.amazon.de/kp/embed?asin=B00ZB5XWBI&amp;preview=newtab&amp;linkCode=kpe&amp;ref_=cm_sw_r_kb_dp_TFMG2EGZE39B63Q4GPEX">Your Code as a Crime Scene</a></h2>
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/B00ZB5XWBI.01.L.jpg" class="img-fluid"></p>
-<p>Version-control systems such as Git are essential for coordinating work between team members and for occasionally rolling back a system that fails in production. But they also provide priceless insights into potential issues with your development process.</p>
-<p>Adam Tornhill wrote this amazing introduction to <em>Software Forensics</em>: mining the history of your version-control system to detect signs of bad design (such as overly complex classes or excessive coupling), and forecasting where bugs are more likely to lurk.</p>
-<p>Every chapter is immediately actionable, whether by a software engineering manager or by the team itself. During my startup days I was able to run this on our codebase, correlating change frequency with module size, and came up with a <a href="../../../../posts/2016/07/predicting-where-the-bugs-are/">heatmap I’ve documented elsewhere</a>, showing where to focus testing efforts. Sure enough, the largest, most frequently changed modules were the most prone to defects.</p>
-<p>It’s a novel way to exploit the information in your version-control system which, as far as I know, has never been proposed elsewhere (and certainly not in software engineering classes). As an additional benefit, it may also put more pressure on the team to be disciplined in keeping the version-control system log clean and tidy.</p>
-</section>
-<section id="applying-uml-and-patterns" class="level2">
-<h2 class="anchored" data-anchor-id="applying-uml-and-patterns"><a href="https://www.amazon.com/dp/0131489062/ref=cm_sw_em_r_mt_dp_HKGR39RMX1RNMV3C6M6T">Applying UML and Patterns</a></h2>
-<p><a href="https://www.amazon.com/dp/0131489062"><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/51gVLEtrCNL._SX398_BO1,204,203,200_.jpg" class="img-fluid"></a></p>
-<p>When used correctly, UML can be a great tool for communicating design decisions in an unambiguous manner. Even as a data scientist, I frequently use UML in my notes to understand the relationships between the entities represented in the datasets. Sadly, misguided attempts to generate code from UML and other myths have given UML an undeserved reputation for being a failed attempt at design formalism, and UML doesn’t seem to be widely used (or understood) these days.</p>
-<p>This book is another “peek over the shoulders of a giant” book where we follow the evolution of two non-trivial applications: a board game and a cash register. Design decisions are expressed with UML throughout the book and updated as the developer learns more about the problem space. I still vividly remember the <em>Aha!</em> moment when the author realised that the playing piece and the player were not separate concepts, and did not need their own classes; they were effectively the same class.</p>
-</section>
-<section id="the-little-schemer-series" class="level2">
-<h2 class="anchored" data-anchor-id="the-little-schemer-series"><a href="https://www.amazon.com/dp/0262560992/ref=cm_sw_em_r_mt_dp_2ZRT5Q0DPDT2KB8NGAP2">The Little Schemer</a> series</h2>
-<p><a href="https://www.amazon.com/dp/0262560992"><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/41d3h12T4PL._SX403_BO1,204,203,200_.jpg" class="img-fluid"></a></p>
-<p><em>Is it true that this is an atom?</em><br>
-<code>atom</code></p>
-<p>Yes, because <code>atom</code> is a string of characters beginning with the letter <code>a</code>.</p>
-<p>Hard to forget the opening question of <em>The Little Schemer</em>, a mind-blowing exposition of the Scheme programming language that begins with atoms (as above) and ends with the <a href="https://en.wikipedia.org/wiki/Fixed-point_combinator#Y_combinator">Y-combinator</a> and a Scheme parser. It’s been said before and I’ll say it again: if you intend to be a professional programmer you need to learn a LISP dialect such as Scheme. I’m not saying you need to be proficient in it, or even to write your own program in it; but you need to understand its paradigms, and see how far it’s possible to push the code-as-data concept that’s been slowly but surely re-discovered in modern programming languages.</p>
-</section>
-<section id="refactoring-databases" class="level2">
-<h2 class="anchored" data-anchor-id="refactoring-databases"><a href="https://www.amazon.com/dp/B001QAP36E/ref=cm_sw_em_r_mt_dp_CNR605ZVVD62TC5N8CHS">Refactoring Databases</a></h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/51mMhFDXhHL.jpg" class="img-fluid figure-img"></p>
-<figcaption>Refactoring Databases: Evolutionary Database Design (Addison-Wesley Signature Series (Fowler)) by [Scott W. Ambler, Pramod J. Sadalage, Martin Fowler, John Graham, Sachin Rekhi, Paul Dorsey]</figcaption>
-</figure>
-</div>
-<p>Databases are frequently used by more than one application in a given organization. Therefore, changing the structure of the schema as the need arises becomes a scary proposition, because one small change to the schema can affect an unknown number of dependents. But it doesn’t need to be that way. Indeed, refactoring a database is just as desirable as refactoring traditional computer code, or even more so. This book shows you how to do it in a safe way, how to communicate the changes to your stakeholders, and how to give them enough time to adapt to the changes.</p>
-<p><em>Refactoring Databases</em> contains a number of techniques to improve the structure of your database as you understand better the business in which it operates. It teaches you techniques based on views and triggers that let you gradually roll out changes over time, announce them to stakeholders, give them a deadline by when they must adapt to the new changes, and deprecate the old schema.</p>
-<p>In a prior gig I applied the techniques in this book and was able to maintain <em>three</em> different schemas concurrently in the same database. We never felt the need to “finish” any schema migration because the system of views and triggers made it possible to support the three schemas indefinitely.</p>
-<p>So who should read this book? Database administrators would be an obvious answer; after all, they are the ones who are going to apply the techniques in this book. But more broadly than that, the whole development team needs to be aware of these techniques because they make possible what was thought to be impossible, that is, rolling out changes to the database without breaking any dependent application.</p>
-<p>These are techniques that software developers, who work on an application talking to a database, must be aware of. Furthermore, if your organisation is agile enough to change its database schema, you need to be aware of this possibility. Therefore you need to structure your application so it becomes immune to those changes, and this book will show you how.</p>
-</section>
-<section id="why-programs-fail" class="level2">
-<h2 class="anchored" data-anchor-id="why-programs-fail"><a href="https://www.amazon.com/dp/B0092L8LCW/ref=cm_sw_em_r_mt_dp_6SYV5NRSK8Z0CGD5FX6Q">Why Programs Fail</a></h2>
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/51sQtQzMs2L._SX402_BO1,204,203,200_.jpg" class="img-fluid"></p>
-<p>Between 40% and 80% of software costs are spent on maintenance, adding new features, or fixing bugs (<a href="https://www.amazon.com/dp/B001TKD4RG/ref=cm_sw_em_r_mt_dp_4Y79VTTW33F60NZPGD63">Facts and Fallacies of Software Engineering</a>). I’m not sure how much time is spent fixing bugs alone but it’s clearly a significant part of the software lifecycle costs. Yet all our curricula and programming books are mainly focused on the initial software development part.</p>
-<p><em>Why Programs Fail</em> is the only book I know that is entirely devoted to the subject of debugging. Instead of the traditional method of stepping through the program with a debugger, mindlessly observing the program until something doesn’t seem right, Andrea Zeller proposes a far more active use of the debugger, informed by hypothesis testing and the construction of mental models of how the program should behave.</p>
-<p>This book taught me a method to find the root cause, or fault, of any software error by successively refuting a sequence of hypotheses on the cause of the error. My engineering notebooks are full of entries that follow the same pattern:</p>
-<ol type="1">
-<li>Form a hypothesis on what the defect might be (<em>can it be that the average of this array of floats is smaller than all the array elements?</em>)</li>
-<li>Write a prediction based on the hypothesis (<em>with this set of inputs, the variable <code>avg</code> will be smaller than the elements, triggering the assertion failure on next line</em>)</li>
-<li>Run an experiment that will refute the prediction if it’s wrong; typically, this means running the code in the debugger, setting local variables or function arguments to the desired values</li>
-<li>Observe the output (<em>wow, indeed <code>avg</code> is smaller than all the elements</em>)</li>
-<li>Confirm of refute the original hypothesis. Refine the hypothesis (<em>maybe this is caused by floating-point rounding errors?</em>), and return to 1) until the defect has been isolated. <a href="../../../../posts/2016/04/where-all-floating-point-values-are-above-average/">Maybe write a blog post about it</a>.</li>
-</ol>
-<p>There’s a lot more in the book and Andreas Zeller also has <a href="https://www.udacity.com/course/software-debugging--cs259">a highly recommended free course on Udacity covering the same topics</a>, such as delta-debugging (reducing failure-causing input to the smallest possible failing case) and fuzz testing (randomly evolving the program input to find failures). Both techniques are used today in advanced error-finding tools such as <a href="https://hypothesis.readthedocs.io/en/latest/">Hypothesis</a> and the <a href="https://github.com/google/AFL">American Fuzzy Lop</a>. Both have been parts of my standard toolkit for years.</p>
-</section>
-<section id="honorable-mentions" class="level2">
-<h2 class="anchored" data-anchor-id="honorable-mentions">Honorable mentions</h2>
-<p>The following books are not strictly speaking programming books, yet I believe they belong on the shelf of any serious programmer who cares about their craft or their brain.</p>
-<section id="pragmatic-thinking-and-learning" class="level3">
-<h3 class="anchored" data-anchor-id="pragmatic-thinking-and-learning"><a href="https://www.amazon.com/dp/1934356050/ref=cm_sw_em_r_mt_dp_K4Y19YEF0SWR98SPN986">Pragmatic Thinking and Learning</a></h3>
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/51vzTtzCFmL._SX415_BO1,204,203,200_.jpg" class="img-fluid"></p>
-<p>Andy Hunt, co-author of <em>The Pragmatic Programmer</em> and co-founder of <em>The Pragmatic Bookshelf</em>, has collected in a single accessible volume all that you need to know about how your brain works and how to use it better. He does an excellent job at explaining the two main modes by which the brain operates, the <em>Rich</em> mode and the <em>Linear</em> mode, and the importance of regularly switching from one to the other.</p>
-<p>The book also includes great tips on how to learn efficiently, how to manage your focus, and how to think of your own journey towards expertise.</p>
-<p>Over the years I’ve come across many other resources that discuss how the brain works and how to make it work better, but there was almost never anything new that hadn’t been described by Andy in this book.</p>
-</section>
-</section>
-<section id="hackers-delight" class="level2">
-<h2 class="anchored" data-anchor-id="hackers-delight"><a href="https://www.amazon.com/dp/0321842685/ref=cm_sw_em_r_mt_dp_G2AQSVZP5NQK4FP2HVWR">Hacker’s delight</a></h2>
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/412u4+9U3LL._SX339_BO1,204,203,200_.jpg" class="img-fluid"></p>
-<p>On the face of it, <em>Hacker’s Delight</em> will only be of interest to compiler writers. Who else needs to know that</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode cpp code-with-copy"><code class="sourceCode cpp"><span id="cb1-1"><span class="cf" style="color: #003B4F;
-background-color: null;
-font-weight: bold;
-font-style: inherit;">if</span> <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">(</span>x <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">==</span> a<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">)</span></span>
-<span id="cb1-2">  x <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">=</span> b<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">;</span></span>
-<span id="cb1-3"><span class="cf" style="color: #003B4F;
-background-color: null;
-font-weight: bold;
-font-style: inherit;">else</span></span>
-<span id="cb1-4">  x <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">=</span> a<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">;</span></span></code></pre></div></div>
-<p>can be replaced with a more efficient</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode cpp code-with-copy"><code class="sourceCode cpp"><span id="cb2-1">x <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">=</span> a <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">^</span> b <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">^</span> x<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">;</span></span></code></pre></div></div>
-<p>I freely admit that there’s nothing in this book that I could ever have found useful in my day to day work, yet I love this book. As the title implies, reading this book is a <em>delight</em> for the curious mind who wants to dive deeper into how machines work. It truly is a delightful, beautifully typeset book that belongs right up there next to your <em>Art of Computer Programming</em> series.</p>
-</section>
-<section id="concrete-mathematics" class="level2">
-<h2 class="anchored" data-anchor-id="concrete-mathematics"><a href="https://www.amazon.com/dp/0201558025/ref=cm_sw_em_r_mt_dp_8FJH12JKM95GXQKB440P">Concrete mathematics</a></h2>
-<p><img src="https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/images/61oqP3wQsiL._SX350_BO1,204,203,200_.jpg" class="img-fluid"></p>
-<p>When it comes to day-to-day programming, <em>Concrete Mathematics</em> is probably the least useful book on this list–but boy was it a joy to read. Clearly intended for a theoretical computer scientist, this book is far more accessible than its older cousins forming the <em>Art of Computer Programming</em> series. It covers everything you need to know about the analysis of algorithms and related topics.</p>
-<p>But what’s really fascinating about this book is the way it shows how a mathematician <em>thinks</em>. Take for example the analysis of the Tower of Hanoi algorithm that introduces the book. It starts with the first few examples, which are enough to form a guess of what the most general formula is; and this guess later informs the search for mathematical proofs. This is <em>not</em> how the analysis of algorithms is generally taught, and I’m really grateful to the authors for showing me that they are human too.</p>
-<p>Oh, and did I mention the marginal notes contributed by the authors’ students? These are worth the price of the book alone, such as this gem:</p>
-<p><em>The summation symbol looks like a distorted pacman.</em></p>
-
-
-</section>
-
- ]]></description>
-  <guid>https://blog.davidlindelof.com/posts/2021/06/the-most-under-rated-programming-books/</guid>
-  <pubDate>Wed, 16 Jun 2021 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
