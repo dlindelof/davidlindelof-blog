@@ -1,6 +1,6 @@
 ---
 title: "A Data Science Stakeholder Playbook"
-date: 2026-12-01
+date: 2026-12-02
 description: "How we used an LLM to draft a Design Patterns-style playbook for recurring stakeholder requests—and then turned it into an AI skill that drafts replies for us."
 image: preview.png
 image-width: "1200"
@@ -9,7 +9,7 @@ image-alt: "A Data Science Stakeholder Playbook: 10 Monty Python-named patterns,
 open-graph: true
 twitter-card:
   card-style: summary_large_image
-draft: true
+draft: false
 categories:
   - tools
   - management
